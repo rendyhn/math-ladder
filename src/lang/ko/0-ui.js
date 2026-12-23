@@ -48,6 +48,7 @@ addUI('ko', {
   subjPhysics: R`물리`,
   subjChem: R`화학`,
   subjGeo: R`지리`,
+  subjMandarin: R`중국어 (인도네시아어)`,
   showAnswer: R`정답 보기`,
   hideAnswer: R`정답 숨기기`,
   answerColon: R`정답:`,

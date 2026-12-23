@@ -48,6 +48,7 @@ addUI('fr', {
   subjPhysics: R`Physique`,
   subjChem: R`Chimie`,
   subjGeo: R`Géographie`,
+  subjMandarin: R`Mandarin (en indonésien)`,
   showAnswer: R`Voir la réponse`,
   hideAnswer: R`Masquer la réponse`,
   answerColon: R`Réponse :`,

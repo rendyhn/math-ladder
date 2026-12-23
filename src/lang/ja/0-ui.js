@@ -48,6 +48,7 @@ addUI('ja', {
   subjPhysics: R`物理`,
   subjChem: R`化学`,
   subjGeo: R`地理`,
+  subjMandarin: R`中国語（インドネシア語版）`,
   showAnswer: R`答えを見る`,
   hideAnswer: R`答えを隠す`,
   answerColon: R`答え：`,

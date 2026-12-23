@@ -48,6 +48,7 @@ addUI('fa', {
   subjPhysics: R`فیزیک`,
   subjChem: R`شیمی`,
   subjGeo: R`جغرافیا`,
+  subjMandarin: R`چینی ماندارین (به اندونزیایی)`,
   showAnswer: R`نمایش پاسخ`,
   hideAnswer: R`پنهان کردن پاسخ`,
   answerColon: R`پاسخ:`,
