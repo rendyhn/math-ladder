@@ -48,6 +48,7 @@ addUI('ar', {
   subjPhysics: R`الفيزياء`,
   subjChem: R`الكيمياء`,
   subjGeo: R`الجغرافيا`,
+  subjMandarin: R`الماندرينية (بالإندونيسية)`,
   showAnswer: R`إظهار الإجابة`,
   hideAnswer: R`إخفاء الإجابة`,
   answerColon: R`الإجابة:`,

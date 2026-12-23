@@ -48,6 +48,7 @@ addUI('zh', {
   subjPhysics: R`物理`,
   subjChem: R`化学`,
   subjGeo: R`地理`,
+  subjMandarin: R`汉语（印尼语讲解）`,
   showAnswer: R`显示答案`,
   hideAnswer: R`隐藏答案`,
   answerColon: R`答案：`,

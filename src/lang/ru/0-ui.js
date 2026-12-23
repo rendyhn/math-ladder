@@ -48,6 +48,7 @@ addUI('ru', {
   subjPhysics: R`Физика`,
   subjChem: R`Химия`,
   subjGeo: R`География`,
+  subjMandarin: R`Китайский (на индонезийском)`,
   showAnswer: R`Показать ответ`,
   hideAnswer: R`Скрыть ответ`,
   answerColon: R`Ответ:`,
